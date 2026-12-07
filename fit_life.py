@@ -30,7 +30,7 @@ except ZeroDivisionError:
     sys.exit(1)
 
 # Подсчет воды: вес * 30 мл, перевод в кг
-water_norm = 30 # мл на кг веса в день
+water_norm = 30  # мл на кг веса в день
 try:
     water_needed = round(user_weight * water_norm / 1000, 1)
 except ValueError:
